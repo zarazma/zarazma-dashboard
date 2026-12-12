@@ -70,7 +70,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "پیلار ۲ (انتخاب روش)",
+        "focusKeyword": "انتخاب روش آزمایشگاهی معدن",
+        "pillarName": "پیلار انتخاب روش آزمایشگاهی",
+        "links": [
+          {
+            "slot": "لینک ۱ • صفحه تجاری",
+            "title": "صفحه خدمات آزمایشگاهی زرآزما",
+            "url": "https://zarazma.com/%d8%ae%d8%af%d9%85%d8%a7%d8%aa/",
+            "anchor": "خدمات تخصصی آزمایشگاه زرآزما"
+          },
+          {
+            "slot": "لینک ۲ • پیلار همکار",
+            "title": "کنترل کیفیت داده‌های آزمایشگاهی معدن (مقاله 01)",
+            "url": "https://zarazma.com/blog/mining-laboratory-data-quality-control/",
+            "anchor": "کنترل کیفیت داده‌های آزمایشگاهی (QA/QC)"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "راهنمای جامع آنالیز مولتی‌المنت استاندارد",
+            "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D9%85%D9%88%D9%84%D8%AA%DB%8C-%D8%A7%D9%84%D9%85%D9%86%D8%AA/",
+            "anchor": "آنالیز مولتی‌المنت استاندارد"
+          }
+        ]
+      }
     },
     {
       "id": "06",
@@ -103,7 +128,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۲",
+        "focusKeyword": "پکیج آزمایشگاهی اکتشاف معدن",
+        "pillarName": "پیلار انتخاب روش آزمایشگاهی (02)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار",
+            "title": "راهنمای انتخاب روش آزمایشگاهی برای پروژه معدنی",
+            "targetId": "02",
+            "anchor": "انتخاب روش آزمایشگاهی پروژه معدنی"
+          },
+          {
+            "slot": "لینک ۲ • مرجع سایت",
+            "title": "راهنمای جامع آنالیز مولتی‌المنت استاندارد",
+            "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D9%85%D9%88%D9%84%D8%AA%DB%8C-%D8%A7%D9%84%D9%85%D9%86%D8%AA/",
+            "anchor": "پکیج‌های آنالیز مولتی‌المنت"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "روش جدید آنالیز طلا و عناصر ردیاب +AuME",
+            "url": "https://zarazma.com/blog/%D8%B1%D9%88%D8%B4-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D8%B7%D9%84%D8%A7-%D9%88-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1-%D8%B1%D8%AF%DB%8C%D8%A7%D8%A8-aume/",
+            "anchor": "روش +AuME برای طلا و عناصر ردیاب"
+          }
+        ]
+      }
     },
     {
       "id": "16",
@@ -136,7 +186,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۲",
+        "focusKeyword": "انتخاب روش آنالیز بر اساس نوع کانسنگ",
+        "pillarName": "پیلار انتخاب روش آزمایشگاهی (02)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار",
+            "title": "راهنمای انتخاب روش آزمایشگاهی برای پروژه معدنی",
+            "targetId": "02",
+            "anchor": "انتخاب روش آزمایشگاهی مناسب"
+          },
+          {
+            "slot": "لینک ۲ • مرجع سایت",
+            "title": "آنالیز فایر اسی (Fire Assay) چیست؟",
+            "url": "https://zarazma.com/blog/%D8%B1%D9%88%D8%B4-%D9%81%D8%A7%DB%8C%D8%B1-%D8%A7%D8%B3%DB%8Cfire-assay/",
+            "anchor": "روش فایر اسی (Fire Assay)"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "آنالیز نمونه‌های پرعیار (Ore Grade)",
+            "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D9%86%D9%85%D9%88%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B9%DB%8C%D8%A7%D8%B1/",
+            "anchor": "آنالیز نمونه‌های پرعیار (Ore Grade)"
+          }
+        ]
+      }
     },
     {
       "id": "04",
@@ -169,7 +244,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "پیلار ۳ (تفسیر گزارش)",
+        "focusKeyword": "تفسیر گزارش آزمایشگاه معدن",
+        "pillarName": "پیلار تفسیر گزارش آزمایشگاهی",
+        "links": [
+          {
+            "slot": "لینک ۱ • پیلار همکار",
+            "title": "راهنمای انتخاب روش آزمایشگاهی برای پروژه معدنی",
+            "targetId": "02",
+            "anchor": "انتخاب روش آزمایشگاهی پروژه"
+          },
+          {
+            "slot": "لینک ۲ • پیلار همکار",
+            "title": "کنترل کیفیت داده‌های آزمایشگاهی معدن (مقاله 01)",
+            "url": "https://zarazma.com/blog/mining-laboratory-data-quality-control/",
+            "anchor": "سیستم کنترل کیفیت آزمایشگاه (QA/QC)"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "دقت و صحت در داده‌های آنالیز معدنی (مقاله 30)",
+            "url": "https://zarazma.com/blog/accuracy-vs-precision-mineral-assay-guide/",
+            "anchor": "تفاوت دقت و صحت در داده‌های معدنی"
+          }
+        ]
+      }
     },
     {
       "id": "25",
@@ -202,7 +302,26 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۳",
+        "focusKeyword": "تفاوت ppm و ppb",
+        "pillarName": "پیلار تفسیر گزارش آزمایشگاهی (04)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار",
+            "title": "تفسیر گزارش آزمایشگاهی مواد معدنی",
+            "targetId": "04",
+            "anchor": "تفسیر گزارش آزمایشگاهی مواد معدنی"
+          },
+          {
+            "slot": "لینک ۲ • مرجع سایت",
+            "title": "راهنمای جامع آنالیز مولتی‌المنت استاندارد",
+            "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D9%85%D9%88%D9%84%D8%AA%DB%8C-%D8%A7%D9%84%D9%85%D9%86%D8%AA/",
+            "anchor": "گزارش‌های آنالیز چندعنصری"
+          }
+        ]
+      }
     },
     {
       "id": "26",
@@ -235,7 +354,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۳",
+        "focusKeyword": "حد تشخیص LOD در گزارش آنالیز",
+        "pillarName": "پیلار تفسیر گزارش آزمایشگاهی (04)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار",
+            "title": "تفسیر گزارش آزمایشگاهی مواد معدنی",
+            "targetId": "04",
+            "anchor": "راهنمای خواندن گزارش آنالیز"
+          },
+          {
+            "slot": "لینک ۲ • مکمل ضد کنیبال",
+            "title": "تفاوت ppm و ppb در گزارش آزمایشگاه",
+            "targetId": "25",
+            "anchor": "واحدهای غلظت ppm و ppb"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "معرفی روش هضم ۴ اسید (۵۶ عنصر) آنالیز ICP-MS",
+            "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-icp-ms/",
+            "anchor": "آنالیز با حد تشخیص فوق‌پایین ICP-MS"
+          }
+        ]
+      }
     },
     {
       "id": "27",
@@ -268,7 +412,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۳",
+        "focusKeyword": "تبدیل درصد اکسید به عنصر",
+        "pillarName": "پیلار تفسیر گزارش آزمایشگاهی (04)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار",
+            "title": "تفسیر گزارش آزمایشگاهی مواد معدنی",
+            "targetId": "04",
+            "anchor": "تفسیر گزارش آزمایشگاهی"
+          },
+          {
+            "slot": "لینک ۲ • مکمل ضد کنیبال",
+            "title": "تفاوت ppm و ppb در گزارش آزمایشگاه",
+            "targetId": "25",
+            "anchor": "تبدیل واحدهای درصد، ppm و ppb"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "آنالیز اکسیدهای فلزی در نمونه‌های معدنی",
+            "url": "https://zarazma.com/blog/metal-oxide-analysis/",
+            "anchor": "آنالیز اکسیدهای فلزی"
+          }
+        ]
+      }
     },
     {
       "id": "09",
@@ -301,7 +470,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۳",
+        "focusKeyword": "علت مغایرت دو گزارش آنالیز",
+        "pillarName": "پیلار تفسیر گزارش آزمایشگاهی (04)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار",
+            "title": "تفسیر گزارش آزمایشگاهی مواد معدنی",
+            "targetId": "04",
+            "anchor": "تفسیر گزارش آنالیز معدنی"
+          },
+          {
+            "slot": "لینک ۲ • به پیلار QA/QC",
+            "title": "کنترل کیفیت داده‌های آزمایشگاهی معدن (مقاله 01)",
+            "url": "https://zarazma.com/blog/mining-laboratory-data-quality-control/",
+            "anchor": "ممیزی کنترل کیفیت (QA/QC)"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "دقت و صحت در داده‌های آنالیز معدنی (مقاله 30)",
+            "url": "https://zarazma.com/blog/accuracy-vs-precision-mineral-assay-guide/",
+            "anchor": "دقت و صحت در آنالیز معدنی"
+          }
+        ]
+      }
     },
     {
       "id": "15",
@@ -334,7 +528,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۳",
+        "focusKeyword": "عدم قطعیت اندازه‌گیری آنالیز معدنی",
+        "pillarName": "پیلار تفسیر گزارش آزمایشگاهی (04)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار",
+            "title": "تفسیر گزارش آزمایشگاهی مواد معدنی",
+            "targetId": "04",
+            "anchor": "تفسیر نتایج آزمایشگاهی"
+          },
+          {
+            "slot": "لینک ۲ • مکمل ضد کنیبال",
+            "title": "بررسی مغایرت دو گزارش آنالیز یک نمونه",
+            "targetId": "09",
+            "anchor": "علت اختلاف دو گزارش آنالیز"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "دقت و صحت در داده‌های آنالیز معدنی (مقاله 30)",
+            "url": "https://zarazma.com/blog/accuracy-vs-precision-mineral-assay-guide/",
+            "anchor": "ارزیابی دقت و تکرارپذیری"
+          }
+        ]
+      }
     },
     {
       "id": "28",
@@ -367,7 +586,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۳ و ۱",
+        "focusKeyword": "خواندن بخش QA QC گزارش آنالیز",
+        "pillarName": "پیلار تفسیر گزارش (04) و پیلار QA/QC (01)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار",
+            "title": "تفسیر گزارش آزمایشگاهی مواد معدنی",
+            "targetId": "04",
+            "anchor": "ساختار گزارش آزمایشگاهی"
+          },
+          {
+            "slot": "لینک ۲ • به پیلار QA/QC",
+            "title": "کنترل کیفیت داده‌های آزمایشگاهی معدن (مقاله 01)",
+            "url": "https://zarazma.com/blog/mining-laboratory-data-quality-control/",
+            "anchor": "اصول پیاده‌سازی QA/QC آزمایشگاه"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "دقت و صحت در داده‌های آنالیز معدنی (مقاله 30)",
+            "url": "https://zarazma.com/blog/accuracy-vs-precision-mineral-assay-guide/",
+            "anchor": "تفاوت دقت و صحت نتایج"
+          }
+        ]
+      }
     },
     {
       "id": "03",
@@ -400,7 +644,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "پیلار ۴ (نمونه‌برداری و تحویل)",
+        "focusKeyword": "نمونه برداری نماینده در اکتشاف معدن",
+        "pillarName": "پیلار نمونه‌برداری نماینده",
+        "links": [
+          {
+            "slot": "لینک ۱ • مرجع جدید سایت",
+            "title": "دستور العمل نحوه ارسال نمونه به آزمایشگاه معدنی",
+            "url": "https://zarazma.com/blog/how-to-send-mineral-samples-to-laboratory/",
+            "anchor": "نحوه ارسال نمونه به آزمایشگاه معدنی"
+          },
+          {
+            "slot": "لینک ۲ • مرجع سایت",
+            "title": "آماده‌سازی نمونه در آنالیز مواد معدنی",
+            "url": "https://zarazma.com/blog/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%86%D9%85%D9%88%D9%86%D9%87/",
+            "anchor": "مراحل آماده‌سازی نمونه در آزمایشگاه"
+          },
+          {
+            "slot": "لینک ۳ • پیلار همکار",
+            "title": "کنترل کیفیت داده‌های آزمایشگاهی معدن (مقاله 01)",
+            "url": "https://zarazma.com/blog/mining-laboratory-data-quality-control/",
+            "anchor": "کنترل کیفیت داده‌های اکتشافی"
+          }
+        ]
+      }
     },
     {
       "id": "07",
@@ -433,7 +702,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۴",
+        "focusKeyword": "خطای نمونه برداری معدن",
+        "pillarName": "پیلار نمونه‌برداری نماینده (03)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار",
+            "title": "نمونه‌برداری نماینده در اکتشاف معدن",
+            "targetId": "03",
+            "anchor": "اصول نمونه‌برداری نماینده"
+          },
+          {
+            "slot": "لینک ۲ • مرجع سایت",
+            "title": "آماده‌سازی نمونه در آنالیز مواد معدنی",
+            "url": "https://zarazma.com/blog/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%86%D9%85%D9%88%D9%86%D9%87/",
+            "anchor": "فرآیند آماده‌سازی نمونه"
+          },
+          {
+            "slot": "لینک ۳ • پیلار QA/QC",
+            "title": "کنترل کیفیت داده‌های آزمایشگاهی معدن (مقاله 01)",
+            "url": "https://zarazma.com/blog/mining-laboratory-data-quality-control/",
+            "anchor": "مدیریت خطا در سیستم QA/QC"
+          }
+        ]
+      }
     },
     {
       "id": "08",
@@ -466,7 +760,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۴",
+        "focusKeyword": "نمونه برداری مغزه حفاری",
+        "pillarName": "پیلار نمونه‌برداری نماینده (03)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار",
+            "title": "نمونه‌برداری نماینده در اکتشاف معدن",
+            "targetId": "03",
+            "anchor": "طراحی نمونه‌برداری نماینده"
+          },
+          {
+            "slot": "لینک ۲ • مکمل ضد کنیبال",
+            "title": "خطای نمونه‌برداری و اثر آن بر عیار معدن",
+            "targetId": "07",
+            "anchor": "کاهش خطای نمونه‌برداری"
+          },
+          {
+            "slot": "لینک ۳ • مرجع جدید سایت",
+            "title": "دستور العمل نحوه ارسال نمونه به آزمایشگاه معدنی",
+            "url": "https://zarazma.com/blog/how-to-send-mineral-samples-to-laboratory/",
+            "anchor": "ارسال مغزه و نمونه به آزمایشگاه"
+          }
+        ]
+      }
     },
     {
       "id": "22",
@@ -499,7 +818,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۴",
+        "focusKeyword": "تقسیم نمونه با ریفل و اسپلیتر",
+        "pillarName": "پیلار نمونه‌برداری نماینده (03)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار",
+            "title": "نمونه‌برداری نماینده در اکتشاف معدن",
+            "targetId": "03",
+            "anchor": "نمونه‌برداری نماینده در معدن"
+          },
+          {
+            "slot": "لینک ۲ • مکمل ضد کنیبال",
+            "title": "خطای نمونه‌برداری و اثر آن بر عیار معدن",
+            "targetId": "07",
+            "anchor": "جلوگیری از خطای تقسیم نمونه"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "آماده‌سازی نمونه در آنالیز مواد معدنی",
+            "url": "https://zarazma.com/blog/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%86%D9%85%D9%88%D9%86%D9%87/",
+            "anchor": "آماده‌سازی و همگن‌سازی نمونه"
+          }
+        ]
+      }
     },
     {
       "id": "23",
@@ -532,7 +876,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۴",
+        "focusKeyword": "زنجیره تحویل نمونه معدنی",
+        "pillarName": "پیلار نمونه‌برداری نماینده (03)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار",
+            "title": "نمونه‌برداری نماینده در اکتشاف معدن",
+            "targetId": "03",
+            "anchor": "مستندسازی نمونه‌برداری معدن"
+          },
+          {
+            "slot": "لینک ۲ • مرجع جدید سایت",
+            "title": "دستور العمل نحوه ارسال نمونه به آزمایشگاه معدنی",
+            "url": "https://zarazma.com/blog/how-to-send-mineral-samples-to-laboratory/",
+            "anchor": "دستورالعمل بسته‌بندی و ارسال نمونه"
+          },
+          {
+            "slot": "لینک ۳ • صفحه تجاری",
+            "title": "ثبت درخواست آنالیز و رزرو آزمایشگاه",
+            "url": "https://zarazma.com/booking/",
+            "anchor": "ثبت درخواست آنلاین آنالیز در زرآزما"
+          }
+        ]
+      }
     },
     {
       "id": "17",
@@ -565,7 +934,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر تخصصی پیلار ۲",
+        "focusKeyword": "آنالیز نمونه های سولفیدی",
+        "pillarName": "پیلار انتخاب روش (02) ← کلاستر 16",
+        "links": [
+          {
+            "slot": "لینک ۱ • کلاستر مادر",
+            "title": "انتخاب روش آنالیز بر اساس نوع کانسنگ",
+            "targetId": "16",
+            "anchor": "انتخاب روش آنالیز بر اساس نوع کانسنگ"
+          },
+          {
+            "slot": "لینک ۲ • مرجع جدید سایت",
+            "title": "تفکیک گوگرد سولفیدی و سولفاتی (مقاله 31)",
+            "url": "https://zarazma.com/blog/sulfide-sulfate-sulfur-speciation-guide/",
+            "anchor": "تفکیک گوگرد سولفیدی و سولفاتی"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "روش هضم ۴ اسید ۳۴ عنصر در آنالیز ICP-OES",
+            "url": "https://zarazma.com/blog/%D8%B1%D9%88%D8%B4-%D9%87%D8%B6%D9%85-%DB%B4-%D8%A7%D8%B3%DB%8C%D8%AF/",
+            "anchor": "هضم ۴ اسید (Multi-Acid)"
+          }
+        ]
+      }
     },
     {
       "id": "18",
@@ -598,7 +992,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر تخصصی پیلار ۲",
+        "focusKeyword": "آنالیز نمونه های اکسیدی",
+        "pillarName": "پیلار انتخاب روش (02) ← کلاستر 16",
+        "links": [
+          {
+            "slot": "لینک ۱ • کلاستر مادر",
+            "title": "انتخاب روش آنالیز بر اساس نوع کانسنگ",
+            "targetId": "16",
+            "anchor": "انتخاب روش بر اساس نوع کانسنگ"
+          },
+          {
+            "slot": "لینک ۲ • مرجع سایت",
+            "title": "آنالیز مس اکسیدی (Oxide Copper)",
+            "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D9%85%D8%B3-%D8%A7%DA%A9%D8%B3%DB%8C%D8%AF%DB%8Coxide-copper/",
+            "anchor": "آنالیز مس اکسیدی"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "ذوب قلیایی در آنالیز نمونه‌های پرعیار",
+            "url": "https://zarazma.com/blog/alkali-fusion-analysis/",
+            "anchor": "روش ذوب قلیایی"
+          }
+        ]
+      }
     },
     {
       "id": "14",
@@ -631,7 +1050,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "مینی‌پیلار ژئوشیمی (پیلار ۵)",
+        "focusKeyword": "آنالیز ژئوشیمیایی سنگ",
+        "pillarName": "پیلار ژئوشیمی اکتشافی",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار ۲",
+            "title": "راهنمای انتخاب روش آزمایشگاهی برای پروژه معدنی",
+            "targetId": "02",
+            "anchor": "انتخاب روش آزمایشگاهی اکتشاف"
+          },
+          {
+            "slot": "لینک ۲ • مکمل محاسباتی",
+            "title": "تبدیل درصد اکسید به درصد عنصر",
+            "targetId": "27",
+            "anchor": "تبدیل اکسیدهای اصلی به درصد عنصر"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "روش هضم ۴ اسید ۳۴ عنصر در آنالیز ICP-OES",
+            "url": "https://zarazma.com/blog/%D8%B1%D9%88%D8%B4-%D9%87%D8%B6%D9%85-%DB%B4-%D8%A7%D8%B3%DB%8C%D8%AF/",
+            "anchor": "آنالیز هضم ۴ اسید"
+          }
+        ]
+      }
     },
     {
       "id": "24",
@@ -664,7 +1108,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۵ و ۴",
+        "focusKeyword": "نمونه برداری رسوبات آبراهه ای",
+        "pillarName": "ژئوشیمی سنگ (14) و نمونه‌برداری (03)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار ۴",
+            "title": "نمونه‌برداری نماینده در اکتشاف معدن",
+            "targetId": "03",
+            "anchor": "اصول نمونه‌برداری اکتشافی"
+          },
+          {
+            "slot": "لینک ۲ • به مینی‌پیلار ۵",
+            "title": "آنالیز ژئوشیمیایی سنگ در اکتشاف معدن",
+            "targetId": "14",
+            "anchor": "آنالیزهای ژئوشیمیایی اکتشافی"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "مطالعات کانی‌های سنگین",
+            "url": "https://zarazma.com/blog/%D9%85%D8%B7%D8%A7%D9%84%D8%B9%D8%A7%D8%AA-%DA%A9%D8%A7%D9%86%DB%8C-%D9%87%D8%A7%DB%8C-%D8%B3%D9%86%DA%AF%D9%8A%D9%86/",
+            "anchor": "مطالعات کانی‌های سنگین"
+          }
+        ]
+      }
     },
     {
       "id": "13",
@@ -697,7 +1166,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۵",
+        "focusKeyword": "عناصر ردیاب در اکتشاف کانسار",
+        "pillarName": "پیلار ژئوشیمی اکتشافی (14)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به مینی‌پیلار ۵",
+            "title": "آنالیز ژئوشیمیایی سنگ در اکتشاف معدن",
+            "targetId": "14",
+            "anchor": "داده‌های ژئوشیمی سنگ"
+          },
+          {
+            "slot": "لینک ۲ • مکمل اکتشافی",
+            "title": "چگونه پکیج آزمایشگاهی مناسب اکتشاف انتخاب کنیم؟",
+            "targetId": "06",
+            "anchor": "انتخاب پکیج آزمایشگاهی اکتشاف"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "روش جدید آنالیز طلا و عناصر ردیاب +AuME",
+            "url": "https://zarazma.com/blog/%D8%B1%D9%88%D8%B4-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D8%B7%D9%84%D8%A7-%D9%88-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1-%D8%B1%D8%AF%DB%8C%D8%A7%D8%A8-aume/",
+            "anchor": "پکیج +AuME برای عناصر ردیاب"
+          }
+        ]
+      }
     },
     {
       "id": "19",
@@ -730,7 +1224,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۱ (QA/QC)",
+        "focusKeyword": "نمونه شاهد Blank آزمایشگاه معدن",
+        "pillarName": "پیلار کنترل کیفیت QA/QC (مقاله 01)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار QA/QC",
+            "title": "کنترل کیفیت داده‌های آزمایشگاهی معدن (مقاله 01)",
+            "url": "https://zarazma.com/blog/mining-laboratory-data-quality-control/",
+            "anchor": "کنترل کیفیت داده‌های آزمایشگاهی (QA/QC)"
+          },
+          {
+            "slot": "لینک ۲ • مکمل گزارشی",
+            "title": "خواندن بخش QA/QC در گزارش آنالیز معدنی",
+            "targetId": "28",
+            "anchor": "تفسیر بخش QA/QC در گزارش آنالیز"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "آنالیز نمونه‌های پرعیار (Ore Grade)",
+            "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D9%86%D9%85%D9%88%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B9%DB%8C%D8%A7%D8%B1/",
+            "anchor": "جلوگیری از آلودگی پس از نمونه‌های پرعیار"
+          }
+        ]
+      }
     },
     {
       "id": "20",
@@ -763,7 +1282,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۱ (QA/QC)",
+        "focusKeyword": "استاندارد مرجع گواهی شده CRM",
+        "pillarName": "پیلار کنترل کیفیت QA/QC (مقاله 01)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار QA/QC",
+            "title": "کنترل کیفیت داده‌های آزمایشگاهی معدن (مقاله 01)",
+            "url": "https://zarazma.com/blog/mining-laboratory-data-quality-control/",
+            "anchor": "چارچوب کنترل کیفیت آزمایشگاهی"
+          },
+          {
+            "slot": "لینک ۲ • مکمل ضد کنیبال",
+            "title": "نمونه شاهد (Blank) در کنترل کیفیت آزمایشگاه",
+            "targetId": "19",
+            "anchor": "استفاده از نمونه شاهد (Blank)"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "دقت و صحت در داده‌های آنالیز معدنی (مقاله 30)",
+            "url": "https://zarazma.com/blog/accuracy-vs-precision-mineral-assay-guide/",
+            "anchor": "سنجش صحت (Accuracy) نتایج"
+          }
+        ]
+      }
     },
     {
       "id": "21",
@@ -796,7 +1340,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۱ (QA/QC)",
+        "focusKeyword": "نمونه تکراری Duplicate معدن",
+        "pillarName": "پیلار کنترل کیفیت QA/QC (مقاله 01)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار QA/QC",
+            "title": "کنترل کیفیت داده‌های آزمایشگاهی معدن (مقاله 01)",
+            "url": "https://zarazma.com/blog/mining-laboratory-data-quality-control/",
+            "anchor": "برنامه کنترل کیفیت آزمایشگاهی"
+          },
+          {
+            "slot": "لینک ۲ • مکمل عملیاتی",
+            "title": "تقسیم نمونه معدنی با ریفل و اسپلیتر",
+            "targetId": "22",
+            "anchor": "تقسیم نمونه با ریفل و اسپلیتر"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "دقت و صحت در داده‌های آنالیز معدنی (مقاله 30)",
+            "url": "https://zarazma.com/blog/accuracy-vs-precision-mineral-assay-guide/",
+            "anchor": "ارزیابی دقت (Precision) در داده‌ها"
+          }
+        ]
+      }
     },
     {
       "id": "29",
@@ -829,7 +1398,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۱ (QA/QC)",
+        "focusKeyword": "نمودار کنترل کیفیت آزمایشگاهی",
+        "pillarName": "پیلار کنترل کیفیت QA/QC (مقاله 01)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار QA/QC",
+            "title": "کنترل کیفیت داده‌های آزمایشگاهی معدن (مقاله 01)",
+            "url": "https://zarazma.com/blog/mining-laboratory-data-quality-control/",
+            "anchor": "سیستم جامع کنترل کیفیت QA/QC"
+          },
+          {
+            "slot": "لینک ۲ • مکمل کنترل صحت",
+            "title": "استاندارد مرجع گواهی‌شده در آنالیز معدنی",
+            "targetId": "20",
+            "anchor": "پایش استاندارد مرجع (CRM)"
+          },
+          {
+            "slot": "لینک ۳ • مکمل کنترل دقت",
+            "title": "نمونه تکراری در QA/QC معدن",
+            "targetId": "21",
+            "anchor": "تحلیل نمونه‌های تکراری (Duplicate)"
+          }
+        ]
+      }
     },
     {
       "id": "05",
@@ -862,7 +1456,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر گوگرد و فرآوری (پیلار ۶)",
+        "focusKeyword": "آنالیز کربن و گوگرد کل",
+        "pillarName": "پیلار فرآوری و گوگرد",
+        "links": [
+          {
+            "slot": "لینک ۱ • مرجع جدید سایت",
+            "title": "تفکیک گوگرد سولفیدی و سولفاتی (مقاله 31)",
+            "url": "https://zarazma.com/blog/sulfide-sulfate-sulfur-speciation-guide/",
+            "anchor": "تفکیک گوگرد سولفیدی و سولفاتی"
+          },
+          {
+            "slot": "لینک ۲ • مکمل کانسنگ",
+            "title": "انتخاب روش آنالیز برای نمونه‌های سولفیدی",
+            "targetId": "17",
+            "anchor": "آنالیز نمونه‌های سولفیدی"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "آنالیز نمونه‌های پرعیار (Ore Grade)",
+            "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D9%86%D9%85%D9%88%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B9%DB%8C%D8%A7%D8%B1/",
+            "anchor": "عیارسنجی نمونه‌های پرعیار"
+          }
+        ]
+      }
     },
     {
       "id": "10",
@@ -895,7 +1514,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "مینی‌پیلار کنسانتره (پیلار ۶)",
+        "focusKeyword": "آنالیز کنسانتره معدنی",
+        "pillarName": "پیلار فرآوری و کنسانتره",
+        "links": [
+          {
+            "slot": "لینک ۱ • مرجع سایت",
+            "title": "آنالیز نمونه‌های پرعیار (Ore Grade)",
+            "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D9%86%D9%85%D9%88%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B9%DB%8C%D8%A7%D8%B1/",
+            "anchor": "روش‌های آنالیز نمونه‌های پرعیار"
+          },
+          {
+            "slot": "لینک ۲ • مرجع سایت",
+            "title": "تیتراسیون آنالیز شیمی تر",
+            "url": "https://zarazma.com/blog/wet-chemistry-analysis-titration/",
+            "anchor": "آنالیز شیمی تر و تیتراسیون دقیق"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "ذوب پراکسیدی در نمونه‌های پرعیار",
+            "url": "https://zarazma.com/blog/peroxide-melting/",
+            "anchor": "روش ذوب پراکسیدی"
+          }
+        ]
+      }
     },
     {
       "id": "11",
@@ -928,7 +1572,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۶",
+        "focusKeyword": "آزمون درجه آزادی کانی ها",
+        "pillarName": "مینی‌پیلار کنسانتره (10) و مینرالوگرافی",
+        "links": [
+          {
+            "slot": "لینک ۱ • به مینی‌پیلار ۶",
+            "title": "آنالیز کنسانتره برای کنترل کیفیت محصول",
+            "targetId": "10",
+            "anchor": "کنترل کیفیت کنسانتره معدنی"
+          },
+          {
+            "slot": "لینک ۲ • مرجع سایت",
+            "title": "مینرالوگرافی؛ راهنمای جامع شناخت و کاربرد",
+            "url": "https://zarazma.com/blog/%D9%85%DB%8C%D9%86%D8%B1%D8%A7%D9%84%D9%88%DA%AF%D8%B1%D8%A7%D9%81%DB%8C/",
+            "anchor": "مطالعات مینرالوگرافی"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "تهیه و مطالعه مقطع صیقلی در مینرالوگرافی",
+            "url": "https://zarazma.com/blog/polished-section-mineralography/",
+            "anchor": "مطالعه مقطع صیقلی"
+          }
+        ]
+      }
     },
     {
       "id": "12",
@@ -961,7 +1630,32 @@ window.ZARAZMA_INITIAL_DATA = {
         false,
         false,
         false
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۶",
+        "focusKeyword": "آنالیز عناصر مزاحم در کنسانتره",
+        "pillarName": "مینی‌پیلار کنسانتره (10)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به مینی‌پیلار ۶",
+            "title": "آنالیز کنسانتره برای کنترل کیفیت محصول",
+            "targetId": "10",
+            "anchor": "آنالیز کنترل کیفیت کنسانتره"
+          },
+          {
+            "slot": "لینک ۲ • مکمل ضد کنیبال",
+            "title": "آنالیز کربن و گوگرد کل در کانسنگ",
+            "targetId": "05",
+            "anchor": "سنجش گوگرد و کربن کل"
+          },
+          {
+            "slot": "لینک ۳ • مرجع سایت",
+            "title": "معرفی روش هضم ۴ اسید آنالیز ICP-MS",
+            "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-icp-ms/",
+            "anchor": "اندازه‌گیری عناصر ردیاب و مزاحم با ICP-MS"
+          }
+        ]
+      }
     },
     {
       "id": "01",
@@ -994,7 +1688,32 @@ window.ZARAZMA_INITIAL_DATA = {
         true,
         true,
         true
-      ]
+      ],
+      "seo": {
+        "role": "پیلار ۱ اصلی (منتشرشده)",
+        "focusKeyword": "کنترل کیفیت داده های آزمایشگاهی معدن",
+        "pillarName": "پیلار مادر کنترل کیفیت QA/QC",
+        "links": [
+          {
+            "slot": "لینک ۱ • کلاستر منتشرشده",
+            "title": "دقت و صحت در داده‌های آنالیز معدنی (مقاله 30)",
+            "url": "https://zarazma.com/blog/accuracy-vs-precision-mineral-assay-guide/",
+            "anchor": "تفاوت دقت و صحت"
+          },
+          {
+            "slot": "لینک ۲ • کلاستر بعدی",
+            "title": "نمونه شاهد (Blank) در کنترل کیفیت",
+            "targetId": "19",
+            "anchor": "کنترل آلودگی با نمونه شاهد Blank"
+          },
+          {
+            "slot": "لینک ۳ • کلاستر بعدی",
+            "title": "استاندارد مرجع گواهی‌شده (CRM)",
+            "targetId": "20",
+            "anchor": "ارزیابی صحت با استاندارد CRM"
+          }
+        ]
+      }
     },
     {
       "id": "submission",
@@ -1027,7 +1746,20 @@ window.ZARAZMA_INITIAL_DATA = {
         true,
         true,
         true
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر تحویل نمونه (منتشرشده)",
+        "focusKeyword": "نحوه ارسال نمونه به آزمایشگاه معدنی",
+        "pillarName": "پیلار نمونه‌برداری و تحویل (03)",
+        "links": [
+          {
+            "slot": "لینک ۱ • صفحه تجاری",
+            "title": "ثبت درخواست آنلاین آنالیز",
+            "url": "https://zarazma.com/booking/",
+            "anchor": "فرم ثبت درخواست آنالیز"
+          }
+        ]
+      }
     },
     {
       "id": "30",
@@ -1060,7 +1792,20 @@ window.ZARAZMA_INITIAL_DATA = {
         true,
         true,
         true
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر پیلار ۱ (منتشرشده)",
+        "focusKeyword": "دقت و صحت در داده های آنالیز معدنی",
+        "pillarName": "پیلار کنترل کیفیت QA/QC (01)",
+        "links": [
+          {
+            "slot": "لینک ۱ • به پیلار ۱",
+            "title": "کنترل کیفیت داده‌های آزمایشگاهی معدن (01)",
+            "url": "https://zarazma.com/blog/mining-laboratory-data-quality-control/",
+            "anchor": "اصول کنترل کیفیت QA/QC"
+          }
+        ]
+      }
     },
     {
       "id": "31",
@@ -1093,7 +1838,20 @@ window.ZARAZMA_INITIAL_DATA = {
         true,
         true,
         true
-      ]
+      ],
+      "seo": {
+        "role": "کلاستر گوگرد (منتشرشده)",
+        "focusKeyword": "تفکیک گوگرد سولفیدی و سولفاتی",
+        "pillarName": "پیلار فرآوری و کانسنگ سولفیدی",
+        "links": [
+          {
+            "slot": "لینک ۱ • کلاستر مکمل",
+            "title": "آنالیز کربن و گوگرد کل در کانسنگ",
+            "targetId": "05",
+            "anchor": "آنالیز کربن و گوگرد کل"
+          }
+        ]
+      }
     }
   ]
 };
