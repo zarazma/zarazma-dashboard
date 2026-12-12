@@ -497,7 +497,7 @@
     table {
       width: 100%;
       border-collapse: collapse;
-      min-width: 980px;
+      min-width: 900px;
     }
 
     thead th {
@@ -686,6 +686,11 @@
     }
 
     .mini-meta { font-size: 11px; color: var(--text-soft); }
+
+    .mini-item .status-select {
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
 
     .weekend-note {
       font-size: 11.5px;
@@ -1099,7 +1104,10 @@
       });
 
       function formatJalaliFull(dateObj) {
-        return faFullFmt.format(dateObj).replace("،", "");
+        const parts = faFullFmt.formatToParts(dateObj);
+        const map = {};
+        parts.forEach(p => { map[p.type] = p.value; });
+        return `${map.weekday} ${map.day} ${map.month} ${map.year}`;
       }
 
       function formatIso(dateObj) {
