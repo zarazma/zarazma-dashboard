@@ -1097,6 +1097,7 @@
       <div class="controls-row">
         <div class="tabs" id="viewTabs">
           <button class="tab-btn active" data-view="schedule">جدول اولویت‌بندی (۲۸ مقاله)</button>
+          <button class="tab-btn" data-view="slugs">🏷️ نامک‌ها و URL انگلیسی</button>
           <button class="tab-btn" data-view="seo">🔗 نقشه لینک‌سازی و سئو (حداکثر ۳ لینک)</button>
           <button class="tab-btn" data-view="phases">نقشه راه ۶ فازی</button>
           <button class="tab-btn" data-view="weekly">تقویم هفتگی</button>
@@ -1404,6 +1405,7 @@
 
         const readMins = Math.max(1, Math.round(nextItem.wordCount / 200));
         const kw = (nextItem.seo && nextItem.seo.focusKeyword) ? nextItem.seo.focusKeyword : "";
+        const slug = (nextItem.seo && nextItem.seo.slug) ? nextItem.seo.slug : "";
         const linkCount = (nextItem.seo && nextItem.seo.links) ? nextItem.seo.links.length : 0;
         el.innerHTML = `
           <div class="hero-emblem">
@@ -1416,8 +1418,8 @@
               <span>📅 <strong>${nextItem.scheduledJalali}</strong> (${nextItem.scheduledIso})</span>
               <span>📁 کد فایل: <strong>${nextItem.code}</strong></span>
               <span>📝 ${nextItem.wordCount.toLocaleString("fa-IR")} کلمه (~${readMins} دقیقه مطالعه)</span>
-              <span>🖼️ ${nextItem.imageCount} تصویر</span>
               ${kw ? `<span>🔑 کلمه کلیدی: <strong>${kw}</strong></span>` : ""}
+              ${slug ? `<span style="direction:ltr;">🏷️ /blog/<strong>${slug}</strong>/</span>` : ""}
               ${linkCount ? `<span>🔗 <strong>${linkCount} لینک داخلی آماده</strong></span>` : ""}
             </div>
           </div>
@@ -1426,7 +1428,7 @@
               ✓ ثبت به‌عنوان منتشرشده
             </button>
             <div style="display:flex;gap:8px;">
-              <button class="btn btn-sm btn-outline-white" style="flex:1;justify-content:center;" data-action="copy-title" data-id="${nextItem.id}">کپی عنوان</button>
+              <button class="btn btn-sm btn-outline-white" style="flex:1;justify-content:center;" data-action="copy-text" data-text="${slug}">کپی نامک</button>
               <button class="btn btn-sm btn-outline-white" style="flex:1;justify-content:center;" data-action="open-drawer" data-id="${nextItem.id}">لینک‌ها و چک‌لیست</button>
             </div>
           </div>
@@ -1722,6 +1724,12 @@
                   </div>
                 </div>
                 <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                  ${seo.slug ? `
+                    <span class="code-badge" style="direction:ltr;font-family:monospace;">
+                      /${seo.slug}/
+                      <button class="btn btn-sm" style="padding:1px 7px;margin-left:4px;" data-action="copy-text" data-text="${seo.slug}">کپی نامک</button>
+                    </span>
+                  ` : ""}
                   ${seo.focusKeyword ? `
                     <span class="kw-pill">
                       🔑 کلمه کلیدی: ${seo.focusKeyword}
@@ -1766,6 +1774,80 @@
         `;
       }
 
+      function renderSlugsView(queue) {
+        const filtered = getFilteredQueue(queue);
+        const publishedPrev = state.articles.filter(a => a.priority === null);
+        const combined = [...filtered, ...publishedPrev];
+
+        const rows = combined.map(item => {
+          const seo = item.seo || {};
+          const slug = seo.slug || "";
+          const fullUrl = item.publishedUrl || seo.suggestedUrl || "";
+          const isSaved = Boolean(item.publishedUrl);
+
+          return `
+            <tr>
+              <td>
+                ${item.priority ? `<span class="priority-pill">${item.priority}</span>` : `<span class="code-badge">منتشرشده</span>`}
+              </td>
+              <td><span class="code-badge">${item.code}</span></td>
+              <td class="title-cell">
+                <button class="article-title-btn" data-action="open-drawer" data-id="${item.id}">${item.title}</button>
+                <div class="article-sub">
+                  ${seo.focusKeyword ? `<span style="color:var(--z-accent);font-weight:600;">🔑 ${seo.focusKeyword}</span>` : ""}
+                </div>
+              </td>
+              <td style="direction:ltr;text-align:left;">
+                <div style="display:flex;align-items:center;gap:6px;">
+                  <code style="background:var(--surface-2);border:1px solid var(--border);padding:4px 9px;border-radius:8px;font-size:12px;color:var(--text-strong);">${slug}</code>
+                  <button class="btn btn-sm" data-action="copy-text" data-text="${slug}">کپی نامک</button>
+                </div>
+              </td>
+              <td style="direction:ltr;text-align:left;">
+                <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                  <span class="date-sub" style="word-break:break-all;max-width:270px;">${fullUrl}</span>
+                  <button class="btn btn-sm btn-primary" data-action="copy-text" data-text="${fullUrl}">کپی URL</button>
+                </div>
+              </td>
+              <td>
+                ${isSaved
+                  ? `<span class="status-select status-published" style="pointer-events:none;">ثبت‌شده ✓</span>`
+                  : `<button class="btn btn-sm btn-emerald" data-action="apply-suggested-url" data-id="${item.id}">تایید لینک پیشنهادی</button>`}
+              </td>
+            </tr>
+          `;
+        }).join("");
+
+        return `
+          <div class="seo-banner" style="grid-template-columns:1fr;margin-bottom:14px;">
+            <div class="seo-step">
+              <div class="seo-step-num">🏷️</div>
+              <div>
+                <div style="font-weight:800;font-size:13.5px;color:var(--text-strong);">نامک (Slug) و آدرس انگلیسی سئوشده تمام ۳۲ مقاله (هماهنگ با ساختار جدید سایت)</div>
+                <div style="font-size:12px;color:var(--text-muted);">کوتاه، انگلیسی، با خط تیره استاندارد و بدون تداخل با ۶۶ مقاله فعلی سایت. هنگام ساخت هر پست در وردپرس، بخش Slug / پیوند یکتا را با دکمه «کپی نامک» جای‌گذاری کنید.</div>
+              </div>
+            </div>
+          </div>
+          <div class="table-card">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>اولویت</th>
+                    <th>کد</th>
+                    <th>عنوان مقاله و کلمه کلیدی</th>
+                    <th>نامک انگلیسی (Slug)</th>
+                    <th>آدرس کامل پیشنهادی (URL)</th>
+                    <th>وضعیت لینک</th>
+                  </tr>
+                </thead>
+                <tbody>${rows}</tbody>
+              </table>
+            </div>
+          </div>
+        `;
+      }
+
       function renderAll() {
         const queue = getScheduledQueue();
         renderHero(queue);
@@ -1778,6 +1860,7 @@
 
         const mainEl = document.getElementById("mainView");
         if (currentView === "schedule") mainEl.innerHTML = renderScheduleTable(queue);
+        else if (currentView === "slugs") mainEl.innerHTML = renderSlugsView(queue);
         else if (currentView === "seo") mainEl.innerHTML = renderSeoView(queue);
         else if (currentView === "phases") mainEl.innerHTML = renderPhasesView(queue);
         else if (currentView === "weekly") mainEl.innerHTML = renderWeeklyView(queue);
@@ -1826,6 +1909,15 @@
                 <span style="font-size:12.5px;">🔑 کلمه کلیدی Rank Math: <strong>${seo.focusKeyword}</strong></span>
                 <button class="btn btn-sm btn-primary" data-action="copy-text" data-text="${seo.focusKeyword}">کپی</button>
               </div>
+              ${seo.slug ? `
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--surface);padding:8px 12px;border-radius:10px;border:1px solid var(--border);">
+                  <span style="font-size:12px;direction:ltr;text-align:left;word-break:break-all;">🏷️ Slug: <strong>${seo.slug}</strong></span>
+                  <div style="display:flex;gap:6px;flex-shrink:0;">
+                    <button class="btn btn-sm" data-action="copy-text" data-text="${seo.slug}">کپی نامک</button>
+                    <button class="btn btn-sm btn-primary" data-action="copy-text" data-text="${seo.suggestedUrl}">کپی URL</button>
+                  </div>
+                </div>
+              ` : ""}
               <div style="display:flex;flex-direction:column;gap:8px;">
                 ${seoLinksHtml}
               </div>
@@ -1848,7 +1940,8 @@
               <option value="in_progress" ${item.status === "in_progress" ? "selected" : ""}>در حال آماده‌سازی</option>
               <option value="published" ${item.status === "published" ? "selected" : ""}>منتشر شده</option>
             </select>
-            <input type="url" class="input-control" id="drawerUrlInput" placeholder="لینک مقاله در سایت (مثلاً https://zarazma.com/blog/...)" value="${item.publishedUrl || ""}" style="direction:ltr;text-align:left;" />
+            <input type="url" class="input-control" id="drawerUrlInput" placeholder="لینک مقاله در سایت (مثلاً ${(seo.suggestedUrl) || 'https://zarazma.com/blog/...'})" value="${item.publishedUrl || ""}" style="direction:ltr;text-align:left;" />
+            ${(!item.publishedUrl && seo.suggestedUrl) ? `<button class="btn btn-sm" id="btnUseSuggestedUrl" style="align-self:flex-start;">✨ جای‌گذاری URL پیشنهادی</button>` : ""}
             <textarea class="input-control" id="drawerNotesInput" rows="3" placeholder="یادداشت ویراستار، کلمه کلیدی اصلی یا لینک‌های داخلی پیشنهادی...">${item.notes || ""}</textarea>
             <button class="btn btn-primary" style="justify-content:center;" id="btnSaveDrawerMeta">ذخیره تغییرات</button>
           </div>
@@ -1863,6 +1956,14 @@
             <ul class="headings-list">${headingsHtml}</ul>
           </div>
         `;
+
+        const btnUseSug = document.getElementById("btnUseSuggestedUrl");
+        if (btnUseSug) {
+          btnUseSug.onclick = () => {
+            document.getElementById("drawerUrlInput").value = seo.suggestedUrl;
+            showToast("URL پیشنهادی جای‌گذاری شد؛ دکمه ذخیره را بزنید");
+          };
+        }
 
         document.getElementById("btnCopyFile").onclick = () => {
           navigator.clipboard.writeText(item.file);
@@ -1954,6 +2055,14 @@
         } else if (action === "copy-text") {
           navigator.clipboard.writeText(target.dataset.text || "");
           showToast("در کلیپ‌بورد کپی شد");
+        } else if (action === "apply-suggested-url") {
+          const item = state.articles.find(a => a.id === id);
+          if (item && item.seo && item.seo.suggestedUrl) {
+            item.publishedUrl = item.seo.suggestedUrl;
+            saveState();
+            renderAll();
+            showToast("URL پیشنهادی برای این مقاله ثبت شد");
+          }
         } else if (action === "move-up") {
           swapPriority(id, -1);
         } else if (action === "move-down") {
