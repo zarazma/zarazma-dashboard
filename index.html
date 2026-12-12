@@ -623,6 +623,160 @@
 
     .reorder-btns { display: inline-flex; gap: 5px; }
 
+    /* SEO & Internal Linking Styles */
+    .seo-banner {
+      background: linear-gradient(135deg, var(--z-primary-soft), var(--z-accent-soft));
+      border: 1px solid rgba(14, 113, 185, 0.25);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .seo-step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+    .seo-step-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--z-accent);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .seo-pillar-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 14px;
+      margin-bottom: 18px;
+    }
+
+    .seo-pillar-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--z-accent);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .seo-cards-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .seo-article-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .seo-article-card.is-next {
+      border-color: var(--z-accent);
+      box-shadow: 0 8px 24px rgba(14, 113, 185, 0.12);
+    }
+
+    .seo-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .kw-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: var(--pill);
+      background: var(--z-accent-soft);
+      border: 1px solid rgba(14, 113, 185, 0.25);
+      color: var(--z-primary);
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    [data-theme="dark"] .kw-pill { color: #93C5FD; }
+
+    .links-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .link-slot-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      justify-content: space-between;
+    }
+
+    .link-slot-tag {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--z-accent);
+    }
+
+    .link-slot-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-strong);
+      line-height: 1.45;
+    }
+
+    .link-anchor-hint {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      background: var(--surface);
+      padding: 5px 8px;
+      border-radius: 8px;
+      border: 1px dashed var(--border);
+    }
+
+    .link-slot-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 2px;
+    }
+
+    @media (max-width: 1024px) {
+      .seo-banner, .seo-pillar-grid, .links-grid-3 {
+        grid-template-columns: 1fr;
+      }
+    }
+
     /* Roadmap & Weekly Grids */
     .grid-cards {
       display: grid;
@@ -943,6 +1097,7 @@
       <div class="controls-row">
         <div class="tabs" id="viewTabs">
           <button class="tab-btn active" data-view="schedule">جدول اولویت‌بندی (۲۸ مقاله)</button>
+          <button class="tab-btn" data-view="seo">🔗 نقشه لینک‌سازی و سئو (حداکثر ۳ لینک)</button>
           <button class="tab-btn" data-view="phases">نقشه راه ۶ فازی</button>
           <button class="tab-btn" data-view="weekly">تقویم هفتگی</button>
           <button class="tab-btn" data-view="published">آرشیو منتشرشده‌ها</button>
@@ -1074,6 +1229,11 @@
           if (saved) {
             const parsed = JSON.parse(saved);
             if (parsed && Array.isArray(parsed.articles)) {
+              const initById = new Map(initialData.articles.map(a => [a.id, a]));
+              parsed.articles = parsed.articles.map(a => {
+                const fresh = initById.get(a.id);
+                return fresh ? { ...a, seo: fresh.seo || {} } : a;
+              });
               return parsed;
             }
           }
@@ -1166,6 +1326,59 @@
         });
       }
 
+      function resolveLinkInfo(linkObj, queue) {
+        if (linkObj.url) {
+          return {
+            resolvedUrl: linkObj.url,
+            isLive: true,
+            badgeText: "آماده لینک‌دهی"
+          };
+        }
+        if (linkObj.targetId) {
+          const target = queue.find(a => a.id === linkObj.targetId) || state.articles.find(a => a.id === linkObj.targetId);
+          if (target && target.publishedUrl) {
+            return {
+              resolvedUrl: target.publishedUrl,
+              isLive: true,
+              badgeText: `ثبت‌شده (اولویت #${target.priority || target.code})`
+            };
+          }
+          return {
+            resolvedUrl: "",
+            isLive: false,
+            targetId: linkObj.targetId,
+            badgeText: target ? `مقاله #${target.priority} (کد ${target.code})` : `کد ${linkObj.targetId}`
+          };
+        }
+        return { resolvedUrl: "", isLive: false, badgeText: "" };
+      }
+
+      function renderLinkSlotCard(linkObj, idx, queue) {
+        const info = resolveLinkInfo(linkObj, queue);
+        const shortUrl = info.resolvedUrl ? decodeURI(info.resolvedUrl).replace("https://zarazma.com", "") : "";
+        return `
+          <div class="link-slot-box">
+            <div>
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:4px;">
+                <span class="link-slot-tag">${idx + 1}. ${linkObj.slot}</span>
+                <span class="code-badge" style="font-size:10.5px;">${info.badgeText}</span>
+              </div>
+              <div class="link-slot-title">${linkObj.title}</div>
+            </div>
+            <div class="link-anchor-hint">✍️ عبارت پیشنهادی لینک: «<strong>${linkObj.anchor}</strong>»</div>
+            <div class="link-slot-actions">
+              ${info.isLive ? `
+                <button class="btn btn-sm btn-primary" data-action="copy-text" data-text="${info.resolvedUrl}">کپی لینک</button>
+                <a class="btn btn-sm" href="${info.resolvedUrl}" target="_blank" rel="noopener" title="${shortUrl}">باز کردن ↗</a>
+              ` : `
+                <button class="btn btn-sm" data-action="open-drawer" data-id="${info.targetId}">ثبت/مشاهده مقاله هدف</button>
+                <span class="date-sub">پس از انتشار مقاله هدف، آدرسش اینجا ظاهر می‌شود</span>
+              `}
+            </div>
+          </div>
+        `;
+      }
+
       function renderHero(queue) {
         const el = document.getElementById("heroNext");
         const nextItem = queue.find(a => a.status !== "published");
@@ -1190,6 +1403,8 @@
         }
 
         const readMins = Math.max(1, Math.round(nextItem.wordCount / 200));
+        const kw = (nextItem.seo && nextItem.seo.focusKeyword) ? nextItem.seo.focusKeyword : "";
+        const linkCount = (nextItem.seo && nextItem.seo.links) ? nextItem.seo.links.length : 0;
         el.innerHTML = `
           <div class="hero-emblem">
             <img src="./assets/favicon-zarazma.png" alt="زرآزما" />
@@ -1202,6 +1417,8 @@
               <span>📁 کد فایل: <strong>${nextItem.code}</strong></span>
               <span>📝 ${nextItem.wordCount.toLocaleString("fa-IR")} کلمه (~${readMins} دقیقه مطالعه)</span>
               <span>🖼️ ${nextItem.imageCount} تصویر</span>
+              ${kw ? `<span>🔑 کلمه کلیدی: <strong>${kw}</strong></span>` : ""}
+              ${linkCount ? `<span>🔗 <strong>${linkCount} لینک داخلی آماده</strong></span>` : ""}
             </div>
           </div>
           <div class="hero-actions">
@@ -1210,7 +1427,7 @@
             </button>
             <div style="display:flex;gap:8px;">
               <button class="btn btn-sm btn-outline-white" style="flex:1;justify-content:center;" data-action="copy-title" data-id="${nextItem.id}">کپی عنوان</button>
-              <button class="btn btn-sm btn-outline-white" style="flex:1;justify-content:center;" data-action="open-drawer" data-id="${nextItem.id}">جزئیات و چک‌لیست</button>
+              <button class="btn btn-sm btn-outline-white" style="flex:1;justify-content:center;" data-action="open-drawer" data-id="${nextItem.id}">لینک‌ها و چک‌لیست</button>
             </div>
           </div>
         `;
@@ -1278,7 +1495,8 @@
                 <div class="article-sub">
                   <span>📝 ${item.wordCount.toLocaleString("fa-IR")} کلمه</span>
                   <span>🖼️ ${item.imageCount} تصویر</span>
-                  <span>☑️ چک‌لیست: ${checkDone}/4</span>
+                  ${item.seo && item.seo.focusKeyword ? `<span style="color:var(--z-accent);font-weight:600;">🔑 ${item.seo.focusKeyword}</span>` : ""}
+                  <span>☑️ ${checkDone}/4</span>
                   ${item.publishedUrl ? `<a href="${item.publishedUrl}" target="_blank" rel="noopener">🔗 لینک مقاله</a>` : ""}
                 </div>
               </td>
@@ -1465,6 +1683,89 @@
         `;
       }
 
+      function renderSeoView(queue) {
+        const filtered = getFilteredQueue(queue);
+        const nextItem = queue.find(a => a.status !== "published");
+
+        const pillarsSummary = [
+          { name: "پیلار ۱: کنترل کیفیت (QA/QC)", head: "مقاله 01 (منتشرشده در سایت)", children: ["#21 (19)", "#22 (20)", "#23 (21)", "#24 (29)", "#10 (28)", "مقاله 30 (منتشرشده)"] },
+          { name: "پیلار ۲: انتخاب روش آزمایشگاهی", head: "اولویت #1 (کد 02)", children: ["#2 (06)", "#3 (16)", "#16 (17)", "#17 (18)", "روش‌های فایر اسی/مولتی‌المنت سایت"] },
+          { name: "پیلار ۳: تفسیر گزارش آزمایشگاهی", head: "اولویت #4 (کد 04)", children: ["#5 (25)", "#6 (26)", "#7 (27)", "#8 (09)", "#9 (15)", "#10 (28)"] },
+          { name: "پیلار ۴: نمونه‌برداری و تحویل", head: "اولویت #11 (کد 03)", children: ["#12 (07)", "#13 (08)", "#14 (22)", "#15 (23)", "ارسال نمونه (منتشرشده)"] },
+          { name: "پیلار ۵: ژئوشیمی اکتشافی", head: "اولویت #18 (کد 14)", children: ["#19 (24)", "#20 (13)", "خاک/آب/REE/AuME سایت"] },
+          { name: "پیلار ۶: فرآوری و کنسانتره", head: "اولویت #26 (کد 10)", children: ["#25 (05)", "#27 (11)", "#28 (12)", "مقاله 31 گوگرد (منتشرشده)", "مینرالوگرافی و XRD سایت"] }
+        ];
+
+        const pillarsHtml = pillarsSummary.map(p => `
+          <div class="seo-pillar-box">
+            <div style="font-weight:800;font-size:13.5px;color:var(--text-strong);">${p.name}</div>
+            <div style="font-size:12px;color:var(--z-accent);font-weight:700;">مرکز پیلار: ${p.head}</div>
+            <div style="display:flex;flex-wrap:wrap;gap:5px;">
+              ${p.children.map(c => `<span class="code-badge">${c}</span>`).join("")}
+            </div>
+          </div>
+        `).join("");
+
+        const cardsHtml = filtered.map(item => {
+          const seo = item.seo || {};
+          const isNext = nextItem && nextItem.id === item.id;
+          const linksHtml = (seo.links || []).map((lnk, idx) => renderLinkSlotCard(lnk, idx, queue)).join("");
+
+          return `
+            <div class="seo-article-card ${isNext ? "is-next" : ""}">
+              <div class="seo-card-head">
+                <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+                  <span class="priority-pill">${item.priority}</span>
+                  <div>
+                    <div style="font-weight:800;font-size:15px;color:var(--text-strong);">${item.title}</div>
+                    <div class="date-sub">📅 ${item.scheduledJalali} • کد فایل: ${item.code} • ${seo.role || ""}</div>
+                  </div>
+                </div>
+                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                  ${seo.focusKeyword ? `
+                    <span class="kw-pill">
+                      🔑 کلمه کلیدی: ${seo.focusKeyword}
+                      <button class="btn btn-sm" style="padding:2px 8px;" data-action="copy-text" data-text="${seo.focusKeyword}">کپی</button>
+                    </span>
+                  ` : ""}
+                  <button class="btn btn-sm" data-action="open-drawer" data-id="${item.id}">جزئیات و ثبت URL</button>
+                </div>
+              </div>
+              <div class="links-grid-3">${linksHtml}</div>
+            </div>
+          `;
+        }).join("");
+
+        return `
+          <div class="seo-banner">
+            <div class="seo-step">
+              <div class="seo-step-num">۱</div>
+              <div>
+                <div style="font-weight:800;font-size:13px;color:var(--text-strong);">کلمه کلیدی یکتا در Rank Math</div>
+                <div style="font-size:12px;color:var(--text-muted);">برای هر مقاله فقط همان کلمه کلیدی آبی‌رنگ را ثبت کنید تا با ۶۶ مقاله سایت کنیبال نشود.</div>
+              </div>
+            </div>
+            <div class="seo-step">
+              <div class="seo-step-num">۲</div>
+              <div>
+                <div style="font-weight:800;font-size:13px;color:var(--text-strong);">دقیقاً حداکثر ۳ لینک داخلی</div>
+                <div style="font-size:12px;color:var(--text-muted);">لینک‌ها از قبل طوری چیده شده‌اند که فقط به پیلار و آدرس‌های برنده سایت اشاره کنند.</div>
+              </div>
+            </div>
+            <div class="seo-step">
+              <div class="seo-step-num">۳</div>
+              <div>
+                <div style="font-weight:800;font-size:13px;color:var(--text-strong);">تکمیل خودکار آدرس‌های جدید</div>
+                <div style="font-size:12px;color:var(--text-muted);">هر مقاله را که در سایت منتشر کردید، لینک آن را در بخش «مدیریت» ثبت کنید تا کارت‌های بعدی خودکار آپدیت شوند.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="seo-pillar-grid">${pillarsHtml}</div>
+          <div class="seo-cards-list">${cardsHtml || '<div class="table-card" style="padding:32px;text-align:center;">مقاله‌ای با این فیلتر یافت نشد.</div>'}</div>
+        `;
+      }
+
       function renderAll() {
         const queue = getScheduledQueue();
         renderHero(queue);
@@ -1477,6 +1778,7 @@
 
         const mainEl = document.getElementById("mainView");
         if (currentView === "schedule") mainEl.innerHTML = renderScheduleTable(queue);
+        else if (currentView === "seo") mainEl.innerHTML = renderSeoView(queue);
         else if (currentView === "phases") mainEl.innerHTML = renderPhasesView(queue);
         else if (currentView === "weekly") mainEl.innerHTML = renderWeeklyView(queue);
         else if (currentView === "published") mainEl.innerHTML = renderPublishedView();
@@ -1493,6 +1795,8 @@
         document.getElementById("drawerPhase").innerHTML = `<span class="phase-dot" style="background:${ph.color}"></span> ${ph.title}`;
 
         const readMins = Math.max(1, Math.round(item.wordCount / 200));
+        const seo = item.seo || {};
+        const seoLinksHtml = (seo.links || []).map((lnk, idx) => renderLinkSlotCard(lnk, idx, queue)).join("");
         const headingsHtml = (item.headings || []).map(h => `<li>${h}</li>`).join("");
         const checklistHtml = CHECKLIST_LABELS.map((lbl, idx) => `
           <label class="checklist-item">
@@ -1513,6 +1817,20 @@
             <div class="stat-box"><strong>${item.imageCount}</strong><span>تصویر</span></div>
             <div class="stat-box"><strong>${(item.sizeKb / 1024).toFixed(1)} MB</strong><span>حجم فایل</span></div>
           </div>
+
+          ${seo.focusKeyword ? `
+            <div class="drawer-section" style="border-color:rgba(14,113,185,0.35);background:var(--z-accent-soft);">
+              <h4>🎯 نقشه سئو و لینک‌سازی داخلی (ضد کنیبال • حداکثر ۳ لینک)</h4>
+              <div style="font-size:12px;color:var(--text-muted);">نقش در ساختار: <strong>${seo.role || ""}</strong> • پیلار: <strong>${seo.pillarName || ""}</strong></div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--surface);padding:8px 12px;border-radius:10px;border:1px solid var(--border);">
+                <span style="font-size:12.5px;">🔑 کلمه کلیدی Rank Math: <strong>${seo.focusKeyword}</strong></span>
+                <button class="btn btn-sm btn-primary" data-action="copy-text" data-text="${seo.focusKeyword}">کپی</button>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:8px;">
+                ${seoLinksHtml}
+              </div>
+            </div>
+          ` : ""}
 
           <div class="drawer-section">
             <h4>📄 فایل منبع (.docx)</h4>
@@ -1633,6 +1951,9 @@
             navigator.clipboard.writeText(item.title);
             showToast("عنوان مقاله کپی شد");
           }
+        } else if (action === "copy-text") {
+          navigator.clipboard.writeText(target.dataset.text || "");
+          showToast("در کلیپ‌بورد کپی شد");
         } else if (action === "move-up") {
           swapPriority(id, -1);
         } else if (action === "move-down") {
