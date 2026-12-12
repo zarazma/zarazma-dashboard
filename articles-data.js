@@ -94,7 +94,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D9%85%D9%88%D9%84%D8%AA%DB%8C-%D8%A7%D9%84%D9%85%D9%86%D8%AA/",
             "anchor": "آنالیز مولتی‌المنت استاندارد"
           }
-        ]
+        ],
+        "slug": "mining-laboratory-method-selection-guide",
+        "suggestedUrl": "https://zarazma.com/blog/mining-laboratory-method-selection-guide/"
       }
     },
     {
@@ -152,7 +154,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/%D8%B1%D9%88%D8%B4-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D8%B7%D9%84%D8%A7-%D9%88-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1-%D8%B1%D8%AF%DB%8C%D8%A7%D8%A8-aume/",
             "anchor": "روش +AuME برای طلا و عناصر ردیاب"
           }
-        ]
+        ],
+        "slug": "mineral-exploration-assay-package-guide",
+        "suggestedUrl": "https://zarazma.com/blog/mineral-exploration-assay-package-guide/"
       }
     },
     {
@@ -210,7 +214,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D9%86%D9%85%D9%88%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B9%DB%8C%D8%A7%D8%B1/",
             "anchor": "آنالیز نمونه‌های پرعیار (Ore Grade)"
           }
-        ]
+        ],
+        "slug": "ore-type-mineral-analysis-selection",
+        "suggestedUrl": "https://zarazma.com/blog/ore-type-mineral-analysis-selection/"
       }
     },
     {
@@ -268,7 +274,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/accuracy-vs-precision-mineral-assay-guide/",
             "anchor": "تفاوت دقت و صحت در داده‌های معدنی"
           }
-        ]
+        ],
+        "slug": "mineral-laboratory-report-interpretation",
+        "suggestedUrl": "https://zarazma.com/blog/mineral-laboratory-report-interpretation/"
       }
     },
     {
@@ -320,7 +328,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D9%85%D9%88%D9%84%D8%AA%DB%8C-%D8%A7%D9%84%D9%85%D9%86%D8%AA/",
             "anchor": "گزارش‌های آنالیز چندعنصری"
           }
-        ]
+        ],
+        "slug": "ppm-vs-ppb-mineral-assay-guide",
+        "suggestedUrl": "https://zarazma.com/blog/ppm-vs-ppb-mineral-assay-guide/"
       }
     },
     {
@@ -378,7 +388,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-icp-ms/",
             "anchor": "آنالیز با حد تشخیص فوق‌پایین ICP-MS"
           }
-        ]
+        ],
+        "slug": "below-detection-limit-lod-loq-guide",
+        "suggestedUrl": "https://zarazma.com/blog/below-detection-limit-lod-loq-guide/"
       }
     },
     {
@@ -436,7 +448,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/metal-oxide-analysis/",
             "anchor": "آنالیز اکسیدهای فلزی"
           }
-        ]
+        ],
+        "slug": "oxide-to-element-conversion-formula",
+        "suggestedUrl": "https://zarazma.com/blog/oxide-to-element-conversion-formula/"
       }
     },
     {
@@ -494,7 +508,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/accuracy-vs-precision-mineral-assay-guide/",
             "anchor": "دقت و صحت در آنالیز معدنی"
           }
-        ]
+        ],
+        "slug": "mineral-assay-report-discrepancy-causes",
+        "suggestedUrl": "https://zarazma.com/blog/mineral-assay-report-discrepancy-causes/"
       }
     },
     {
@@ -552,7 +568,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/accuracy-vs-precision-mineral-assay-guide/",
             "anchor": "ارزیابی دقت و تکرارپذیری"
           }
-        ]
+        ],
+        "slug": "measurement-uncertainty-mineral-laboratory",
+        "suggestedUrl": "https://zarazma.com/blog/measurement-uncertainty-mineral-laboratory/"
       }
     },
     {
@@ -610,7 +628,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/accuracy-vs-precision-mineral-assay-guide/",
             "anchor": "تفاوت دقت و صحت نتایج"
           }
-        ]
+        ],
+        "slug": "reading-qa-qc-section-assay-report",
+        "suggestedUrl": "https://zarazma.com/blog/reading-qa-qc-section-assay-report/"
       }
     },
     {
@@ -668,7 +688,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/mining-laboratory-data-quality-control/",
             "anchor": "کنترل کیفیت داده‌های اکتشافی"
           }
-        ]
+        ],
+        "slug": "representative-sampling-mineral-exploration",
+        "suggestedUrl": "https://zarazma.com/blog/representative-sampling-mineral-exploration/"
       }
     },
     {
@@ -726,7 +748,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/mining-laboratory-data-quality-control/",
             "anchor": "مدیریت خطا در سیستم QA/QC"
           }
-        ]
+        ],
+        "slug": "mining-sampling-error-grade-impact",
+        "suggestedUrl": "https://zarazma.com/blog/mining-sampling-error-grade-impact/"
       }
     },
     {
@@ -784,7 +808,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/how-to-send-mineral-samples-to-laboratory/",
             "anchor": "ارسال مغزه و نمونه به آزمایشگاه"
           }
-        ]
+        ],
+        "slug": "drill-core-sampling-assay-guide",
+        "suggestedUrl": "https://zarazma.com/blog/drill-core-sampling-assay-guide/"
       }
     },
     {
@@ -842,7 +868,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%86%D9%85%D9%88%D9%86%D9%87/",
             "anchor": "آماده‌سازی و همگن‌سازی نمونه"
           }
-        ]
+        ],
+        "slug": "mineral-sample-splitting-riffle-splitter",
+        "suggestedUrl": "https://zarazma.com/blog/mineral-sample-splitting-riffle-splitter/"
       }
     },
     {
@@ -900,7 +928,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/booking/",
             "anchor": "ثبت درخواست آنلاین آنالیز در زرآزما"
           }
-        ]
+        ],
+        "slug": "mineral-sample-chain-of-custody",
+        "suggestedUrl": "https://zarazma.com/blog/mineral-sample-chain-of-custody/"
       }
     },
     {
@@ -958,7 +988,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/%D8%B1%D9%88%D8%B4-%D9%87%D8%B6%D9%85-%DB%B4-%D8%A7%D8%B3%DB%8C%D8%AF/",
             "anchor": "هضم ۴ اسید (Multi-Acid)"
           }
-        ]
+        ],
+        "slug": "sulfide-ore-analysis-method-guide",
+        "suggestedUrl": "https://zarazma.com/blog/sulfide-ore-analysis-method-guide/"
       }
     },
     {
@@ -1016,7 +1048,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/alkali-fusion-analysis/",
             "anchor": "روش ذوب قلیایی"
           }
-        ]
+        ],
+        "slug": "oxide-ore-analysis-method-guide",
+        "suggestedUrl": "https://zarazma.com/blog/oxide-ore-analysis-method-guide/"
       }
     },
     {
@@ -1074,7 +1108,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/%D8%B1%D9%88%D8%B4-%D9%87%D8%B6%D9%85-%DB%B4-%D8%A7%D8%B3%DB%8C%D8%AF/",
             "anchor": "آنالیز هضم ۴ اسید"
           }
-        ]
+        ],
+        "slug": "lithogeochemistry-rock-geochemical-analysis",
+        "suggestedUrl": "https://zarazma.com/blog/lithogeochemistry-rock-geochemical-analysis/"
       }
     },
     {
@@ -1132,7 +1168,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/%D9%85%D8%B7%D8%A7%D9%84%D8%B9%D8%A7%D8%AA-%DA%A9%D8%A7%D9%86%DB%8C-%D9%87%D8%A7%DB%8C-%D8%B3%D9%86%DA%AF%D9%8A%D9%86/",
             "anchor": "مطالعات کانی‌های سنگین"
           }
-        ]
+        ],
+        "slug": "stream-sediment-sampling-exploration",
+        "suggestedUrl": "https://zarazma.com/blog/stream-sediment-sampling-exploration/"
       }
     },
     {
@@ -1190,7 +1228,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/%D8%B1%D9%88%D8%B4-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D8%B7%D9%84%D8%A7-%D9%88-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1-%D8%B1%D8%AF%DB%8C%D8%A7%D8%A8-aume/",
             "anchor": "پکیج +AuME برای عناصر ردیاب"
           }
-        ]
+        ],
+        "slug": "pathfinder-elements-mineral-exploration",
+        "suggestedUrl": "https://zarazma.com/blog/pathfinder-elements-mineral-exploration/"
       }
     },
     {
@@ -1248,7 +1288,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D9%86%D9%85%D9%88%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B9%DB%8C%D8%A7%D8%B1/",
             "anchor": "جلوگیری از آلودگی پس از نمونه‌های پرعیار"
           }
-        ]
+        ],
+        "slug": "blank-sample-mining-qa-qc",
+        "suggestedUrl": "https://zarazma.com/blog/blank-sample-mining-qa-qc/"
       }
     },
     {
@@ -1306,7 +1348,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/accuracy-vs-precision-mineral-assay-guide/",
             "anchor": "سنجش صحت (Accuracy) نتایج"
           }
-        ]
+        ],
+        "slug": "certified-reference-material-crm-mining",
+        "suggestedUrl": "https://zarazma.com/blog/certified-reference-material-crm-mining/"
       }
     },
     {
@@ -1364,7 +1408,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/accuracy-vs-precision-mineral-assay-guide/",
             "anchor": "ارزیابی دقت (Precision) در داده‌ها"
           }
-        ]
+        ],
+        "slug": "duplicate-samples-mining-qa-qc",
+        "suggestedUrl": "https://zarazma.com/blog/duplicate-samples-mining-qa-qc/"
       }
     },
     {
@@ -1422,7 +1468,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "targetId": "21",
             "anchor": "تحلیل نمونه‌های تکراری (Duplicate)"
           }
-        ]
+        ],
+        "slug": "laboratory-quality-control-charts-guide",
+        "suggestedUrl": "https://zarazma.com/blog/laboratory-quality-control-charts-guide/"
       }
     },
     {
@@ -1480,7 +1528,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D9%86%D9%85%D9%88%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B9%DB%8C%D8%A7%D8%B1/",
             "anchor": "عیارسنجی نمونه‌های پرعیار"
           }
-        ]
+        ],
+        "slug": "total-carbon-sulfur-ore-analysis",
+        "suggestedUrl": "https://zarazma.com/blog/total-carbon-sulfur-ore-analysis/"
       }
     },
     {
@@ -1538,7 +1588,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/peroxide-melting/",
             "anchor": "روش ذوب پراکسیدی"
           }
-        ]
+        ],
+        "slug": "mineral-concentrate-quality-control-analysis",
+        "suggestedUrl": "https://zarazma.com/blog/mineral-concentrate-quality-control-analysis/"
       }
     },
     {
@@ -1596,7 +1648,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/polished-section-mineralography/",
             "anchor": "مطالعه مقطع صیقلی"
           }
-        ]
+        ],
+        "slug": "mineral-liberation-analysis-processing",
+        "suggestedUrl": "https://zarazma.com/blog/mineral-liberation-analysis-processing/"
       }
     },
     {
@@ -1654,7 +1708,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-icp-ms/",
             "anchor": "اندازه‌گیری عناصر ردیاب و مزاحم با ICP-MS"
           }
-        ]
+        ],
+        "slug": "penalty-elements-mineral-concentrate-analysis",
+        "suggestedUrl": "https://zarazma.com/blog/penalty-elements-mineral-concentrate-analysis/"
       }
     },
     {
@@ -1712,7 +1768,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "targetId": "20",
             "anchor": "ارزیابی صحت با استاندارد CRM"
           }
-        ]
+        ],
+        "slug": "mining-laboratory-data-quality-control",
+        "suggestedUrl": "https://zarazma.com/blog/mining-laboratory-data-quality-control/"
       }
     },
     {
@@ -1758,7 +1816,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/booking/",
             "anchor": "فرم ثبت درخواست آنالیز"
           }
-        ]
+        ],
+        "slug": "how-to-send-mineral-samples-to-laboratory",
+        "suggestedUrl": "https://zarazma.com/blog/how-to-send-mineral-samples-to-laboratory/"
       }
     },
     {
@@ -1804,7 +1864,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "url": "https://zarazma.com/blog/mining-laboratory-data-quality-control/",
             "anchor": "اصول کنترل کیفیت QA/QC"
           }
-        ]
+        ],
+        "slug": "accuracy-vs-precision-mineral-assay-guide",
+        "suggestedUrl": "https://zarazma.com/blog/accuracy-vs-precision-mineral-assay-guide/"
       }
     },
     {
@@ -1850,7 +1912,9 @@ window.ZARAZMA_INITIAL_DATA = {
             "targetId": "05",
             "anchor": "آنالیز کربن و گوگرد کل"
           }
-        ]
+        ],
+        "slug": "sulfide-sulfate-sulfur-speciation-guide",
+        "suggestedUrl": "https://zarazma.com/blog/sulfide-sulfate-sulfur-speciation-guide/"
       }
     }
   ]
