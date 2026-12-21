@@ -1,5 +1,5 @@
 window.ZARAZMA_INITIAL_DATA = {
-  "defaultStartDate": "2026-12-13",
+  "defaultStartDate": "2026-12-21",
   "phases": [
     {
       "id": 1,
@@ -61,9 +61,9 @@ window.ZARAZMA_INITIAL_DATA = {
         "تطبیق استراتژی تحلیلی با مرحله اکتشافی و ماهیت کانی‌سازی کانسار"
       ],
       "excerpt": "راهنمای انتخاب روش آزمایشگاهی برای پروژه معدنی انتخاب روش آزمایشگاهی در پروژه معدنی به نام دستگاه محدود نمی‌شود. نوع کانسنگ، عنصر هدف، محدوده عیار، مرحله پروژه و حد تشخیص موردنیاز همگی در این تصمیم نقش دارند. روش نامتناس",
-      "status": "scheduled",
-      "publishedUrl": "",
-      "publishedDate": "",
+      "status": "published",
+      "publishedUrl": "https://zarazma.com/blog/mining-laboratory-method-selection-guide/",
+      "publishedDate": "2026-12-21",
       "notes": "",
       "checklist": [
         false,
