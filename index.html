@@ -1416,7 +1416,7 @@
             <div class="hero-title">${nextItem.title}</div>
             <div class="hero-meta">
               <span>📅 <strong>${nextItem.scheduledJalali}</strong> (${nextItem.scheduledIso})</span>
-              <span>📁 کد فایل: <strong>${nextItem.code}</strong></span>
+              <span>📁 شماره فایل: <strong>${nextItem.code}</strong></span>
               <span>📝 ${nextItem.wordCount.toLocaleString("fa-IR")} کلمه (~${readMins} دقیقه مطالعه)</span>
               ${kw ? `<span>🔑 کلمه کلیدی: <strong>${kw}</strong></span>` : ""}
               ${slug ? `<span style="direction:ltr;">🏷️ /blog/<strong>${slug}</strong>/</span>` : ""}
@@ -1491,7 +1491,7 @@
                 <div class="date-main">${item.scheduledJalali}</div>
                 <div class="date-sub">${item.scheduledIso} • هفته ${item.weekIndex}</div>
               </td>
-              <td><span class="code-badge">${item.code}</span></td>
+              <td><span class="code-badge" title="شماره فایل در پوشه: ${item.file}">فایل ${item.code}</span></td>
               <td class="title-cell">
                 <button class="article-title-btn" data-action="open-drawer" data-id="${item.id}">${item.title}</button>
                 <div class="article-sub">
@@ -1534,7 +1534,7 @@
                   <tr>
                     <th>اولویت</th>
                     <th>تاریخ انتشار</th>
-                    <th>کد فایل</th>
+                    <th>شماره فایل</th>
                     <th>عنوان مقاله و جزئیات</th>
                     <th>فاز موضوعی</th>
                     <th>وضعیت</th>
@@ -1559,8 +1559,8 @@
               <div class="mini-item-left">
                 <span class="priority-pill" style="width:26px;height:26px;font-size:12px;">${item.priority}</span>
                 <div style="min-width:0;">
-                  <div class="mini-title">${item.title}</div>
-                  <div class="mini-meta">${item.scheduledJalali} • کد ${item.code}</div>
+                  <div class="mini-title"><span class="code-badge" style="font-size:11px;padding:1px 7px;margin-left:6px;">فایل ${item.code}</span>${item.title}</div>
+                  <div class="mini-meta">${item.scheduledJalali} • شماره فایل ${item.code}</div>
                 </div>
               </div>
               <span class="status-select status-${item.status}" style="pointer-events:none;font-size:11px;padding:3px 9px;">
@@ -1616,8 +1616,8 @@
               <div class="mini-item-left">
                 <span class="priority-pill" style="width:26px;height:26px;font-size:12px;">${item.priority}</span>
                 <div style="min-width:0;">
-                  <div class="mini-title">${item.title}</div>
-                  <div class="mini-meta">${item.scheduledJalali} (${item.scheduledIso}) • کد ${item.code}</div>
+                  <div class="mini-title"><span class="code-badge" style="font-size:11px;padding:1px 7px;margin-left:6px;">فایل ${item.code}</span>${item.title}</div>
+                  <div class="mini-meta">${item.scheduledJalali} (${item.scheduledIso}) • شماره فایل ${item.code}</div>
                 </div>
               </div>
               <span class="status-select status-${item.status}" style="pointer-events:none;font-size:11px;padding:3px 9px;">
@@ -1648,7 +1648,7 @@
         const publishedList = state.articles.filter(a => a.status === "published");
         const rows = publishedList.map(item => `
           <tr>
-            <td><span class="code-badge">${item.code}</span></td>
+            <td><span class="code-badge" title="شماره فایل در پوشه: ${item.file}">فایل ${item.code}</span></td>
             <td class="title-cell">
               <button class="article-title-btn" data-action="open-drawer" data-id="${item.id}">${item.title}</button>
               <div class="article-sub">
@@ -1671,7 +1671,7 @@
               <table>
                 <thead>
                   <tr>
-                    <th>کد</th>
+                    <th>شماره فایل</th>
                     <th>عنوان مقاله و نام فایل</th>
                     <th>دسته</th>
                     <th>تاریخ انتشار</th>
@@ -1720,7 +1720,7 @@
                   <span class="priority-pill">${item.priority}</span>
                   <div>
                     <div style="font-weight:800;font-size:15px;color:var(--text-strong);">${item.title}</div>
-                    <div class="date-sub">📅 ${item.scheduledJalali} • کد فایل: ${item.code} • ${seo.role || ""}</div>
+                    <div class="date-sub">📅 ${item.scheduledJalali} • شماره فایل: ${item.code} • ${seo.role || ""}</div>
                   </div>
                 </div>
                 <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
@@ -1790,7 +1790,7 @@
               <td>
                 ${item.priority ? `<span class="priority-pill">${item.priority}</span>` : `<span class="code-badge">منتشرشده</span>`}
               </td>
-              <td><span class="code-badge">${item.code}</span></td>
+              <td><span class="code-badge" title="شماره فایل در پوشه: ${item.file}">فایل ${item.code}</span></td>
               <td class="title-cell">
                 <button class="article-title-btn" data-action="open-drawer" data-id="${item.id}">${item.title}</button>
                 <div class="article-sub">
@@ -1834,7 +1834,7 @@
                 <thead>
                   <tr>
                     <th>اولویت</th>
-                    <th>کد</th>
+                    <th>شماره فایل</th>
                     <th>عنوان مقاله و کلمه کلیدی</th>
                     <th>نامک انگلیسی (Slug)</th>
                     <th>آدرس کامل پیشنهادی (URL)</th>
