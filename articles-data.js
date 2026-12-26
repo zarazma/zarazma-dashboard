@@ -121,9 +121,9 @@ window.ZARAZMA_INITIAL_DATA = {
         "جدول راهنمای سریع"
       ],
       "excerpt": "چگونه پکیج آزمایشگاهی مناسب اکتشاف معدن انتخاب کنیم؟ انتخاب پکیج آزمایشگاهی مناسب برای اکتشاف معدن یکی از موضوعات کلیدی در تولید و تفسیر داده‌های قابل اعتماد معدنی است. در این راهنما، معیارهای انتخاب تعداد عناصر، نوع هضم",
-      "status": "scheduled",
-      "publishedUrl": "",
-      "publishedDate": "",
+      "status": "published",
+      "publishedUrl": "https://zarazma.com/blog/mineral-exploration-assay-package-guide/",
+      "publishedDate": "2026-12-22",
       "notes": "",
       "checklist": [
         false,
@@ -1917,5 +1917,8 @@ window.ZARAZMA_INITIAL_DATA = {
         "suggestedUrl": "https://zarazma.com/blog/sulfide-sulfate-sulfur-speciation-guide/"
       }
     }
+  ],
+  "skipDates": [
+    "2026-12-23"
   ]
 };

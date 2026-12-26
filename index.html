@@ -1200,10 +1200,10 @@
 
   <div class="toast" id="toast"></div>
 
-  <script src="./articles-data.js?v=20261221"></script>
+  <script src="./articles-data.js?v=20261226"></script>
   <script>
     (function () {
-      const STORAGE_KEY = "zarazma_editorial_dashboard_v2";
+      const STORAGE_KEY = "zarazma_editorial_dashboard_v3";
       const THEME_KEY = "zarazma_dashboard_theme";
 
       const CHECKLIST_LABELS = [
@@ -1283,11 +1283,12 @@
           .filter(a => a.priority !== null)
           .sort((a, b) => a.priority - b.priority);
 
+        const skipDates = new Set(initialData.skipDates || []);
         const [sy, sm, sd] = (state.startDate || initialData.defaultStartDate).split("-").map(Number);
         let cursor = new Date(sy, sm - 1, sd, 12, 0, 0);
 
         return queue.map((article, idx) => {
-          while (cursor.getDay() === 4 || cursor.getDay() === 5) {
+          while (cursor.getDay() === 4 || cursor.getDay() === 5 || skipDates.has(formatIso(cursor))) {
             cursor.setDate(cursor.getDate() + 1);
           }
           const assigned = new Date(cursor.getTime());
