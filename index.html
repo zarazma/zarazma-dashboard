@@ -1200,7 +1200,7 @@
 
   <div class="toast" id="toast"></div>
 
-  <script src="./articles-data.js?v=20261228"></script>
+  <script src="./articles-data.js?v=20261228b"></script>
   <script>
     (function () {
       const STORAGE_KEY = "zarazma_editorial_dashboard_v3";
@@ -1233,7 +1233,7 @@
               const initById = new Map(initialData.articles.map(a => [a.id, a]));
               parsed.articles = parsed.articles.map(a => {
                 const fresh = initById.get(a.id);
-                return fresh ? { ...a, seo: fresh.seo || {} } : a;
+                return fresh ? { ...a, title: fresh.title, headings: fresh.headings, excerpt: fresh.excerpt, seo: fresh.seo || {} } : a;
               });
               return parsed;
             }
