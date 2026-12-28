@@ -1523,10 +1523,10 @@ window.ZARAZMA_INITIAL_DATA = {
             "anchor": "آنالیز نمونه‌های سولفیدی"
           },
           {
-            "slot": "لینک ۳ • مرجع سایت",
-            "title": "آنالیز نمونه‌های پرعیار (Ore Grade)",
-            "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D9%86%D9%85%D9%88%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B9%DB%8C%D8%A7%D8%B1/",
-            "anchor": "عیارسنجی نمونه‌های پرعیار"
+            "slot": "لینک ۳ • به پیلار ۲",
+            "title": "راهنمای انتخاب روش آزمایشگاهی برای پروژه معدنی",
+            "targetId": "02",
+            "anchor": "راهنمای انتخاب روش آنالیز معدنی"
           }
         ],
         "slug": "total-carbon-sulfur-ore-analysis",
@@ -1583,10 +1583,10 @@ window.ZARAZMA_INITIAL_DATA = {
             "anchor": "آنالیز شیمی تر و تیتراسیون دقیق"
           },
           {
-            "slot": "لینک ۳ • مرجع سایت",
-            "title": "ذوب پراکسیدی در نمونه‌های پرعیار",
-            "url": "https://zarazma.com/blog/peroxide-melting/",
-            "anchor": "روش ذوب پراکسیدی"
+            "slot": "لینک ۳ • به پیلار QA/QC",
+            "title": "کنترل کیفیت داده‌های آزمایشگاهی معدن (مقاله 01)",
+            "url": "https://zarazma.com/blog/mining-laboratory-data-quality-control/",
+            "anchor": "استانداردهای کنترل کیفیت (QA/QC) آزمایشگاه"
           }
         ],
         "slug": "mineral-concentrate-quality-control-analysis",
