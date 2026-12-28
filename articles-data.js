@@ -327,6 +327,12 @@ window.ZARAZMA_INITIAL_DATA = {
             "title": "راهنمای جامع آنالیز مولتی‌المنت استاندارد",
             "url": "https://zarazma.com/blog/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B2-%D9%85%D9%88%D9%84%D8%AA%DB%8C-%D8%A7%D9%84%D9%85%D9%86%D8%AA/",
             "anchor": "گزارش‌های آنالیز چندعنصری"
+          },
+          {
+            "slot": "لینک ۳ • صفحه تجاری",
+            "title": "صفحه خدمات آزمایشگاهی زرآزما",
+            "url": "https://zarazma.com/%d8%ae%d8%af%d9%85%d8%a7%d8%aa/",
+            "anchor": "خدمات آنالیز مواد معدنی زرآزما"
           }
         ],
         "slug": "ppm-vs-ppb-mineral-assay-guide",
